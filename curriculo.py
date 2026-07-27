@@ -45,7 +45,7 @@ st.subheader("💼 Experiência Profissional")
 
 # --- PUC-Rio ---
 st.markdown("### **Instituto ECOA – PUC-Rio**")
-st.caption("Técnico Residente em Análise de Dados | 08/2025 – 11/2025")
+st.caption("Técnico Residente em Análise de Dados | 08/2025 a 11/2025")
 st.write("""
 - Tratamento e análise de dados para geração de insights operacionais e estratégicos.
 - Desenvolvimento de dashboards, pipelines de dados e visualizações dinâmicas.
