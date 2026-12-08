@@ -32,12 +32,11 @@ st.markdown(
 
 st.markdown(
     "📍 Ribeirão Preto – SP  |  "
-    "📧 [st.markdown(
-    "[📧 E-mail](https://outlook.live.com/mail/0/deeplink/compose?to=rogersamacedo%40hotmail.com)" |  "
+st.markdown(
+    "📧 [E-mail](https://outlook.live.com/mail/0/deeplink/compose?to=rogersamacedo%40hotmail.com)  |  "
     "🔗 [LinkedIn](https://www.linkedin.com/in/rogerio-macedo-11201229/)  |  "
     "💻 [GitHub](https://github.com/Rogersamacedo)"
 )
-
 st.divider()
 
 # Navegação
