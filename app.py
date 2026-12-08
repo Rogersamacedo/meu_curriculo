@@ -4,7 +4,7 @@ import streamlit as st
 st.set_page_config(page_title="Meu Currículo", page_icon="📊")
 
 # Cabeçalho
-st.title("João Silva") # Troque pelo seu nome
+st.title("Rogério Sá de Macedo") # Troque pelo seu nome
 st.subheader("Aspirante a Cientista de Dados | Aluno Indicium Academy")
 
 # Contatos
