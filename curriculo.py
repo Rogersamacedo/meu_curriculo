@@ -1,91 +1,323 @@
+
 import streamlit as st
 
-# Configuração da página
-st.set_page_config(page_title="Currículo - Rogério Sá de Macedo", page_icon="📄")
+st.set_page_config(
+    page_title="Rogério Sá de Macedo | Engenharia de IA",
+    page_icon="🤖",
+    layout="wide"
+)
 
-# --- CABEÇALHO ---
+# Identidade visual
+st.markdown("""
+<style>
+    .block-container {
+        max-width: 1150px;
+        padding-top: 2rem;
+        padding-bottom: 3rem;
+    }
+    [data-testid="stMetric"] {
+        background: rgba(128, 128, 128, 0.08);
+        padding: 15px;
+        border-radius: 10px;
+    }
+</style>
+""", unsafe_allow_html=True)
+
+# Cabeçalho
 st.title("Rogério Sá de Macedo")
-col1, col2 = st.columns(2)
+st.subheader("Engenharia de Inteligência Artificial")
+st.markdown(
+    "Agentes inteligentes • IA Generativa • Ciência de Dados • Visão Computacional"
+)
 
-with col1:
-    st.markdown("📍 Ribeirão Preto - SP")
-    st.markdown("📞 +55 (16) 9 9786-3346")
-with col2:
-    st.markdown("📧 [rogersamacedo@hotmail.com](mailto:rogersamacedo@hotmail.com)")
-    st.markdown("🔗 [LinkedIn](https://www.linkedin.com/in/rog%C3%A9rio-s%C3%A1-de-macedo-11201229/)")
+st.markdown(
+    "📍 Ribeirão Preto – SP  |  "
+    "📧 [E-mail](mailto:rogersamacedo@hotmail.com)  |  "
+    "🔗 [LinkedIn](https://www.linkedin.com/in/rogerio-macedo-11201229/)  |  "
+    "💻 [GitHub](https://github.com/Rogersamacedo)"
+)
 
 st.divider()
 
-# --- OBJETIVO ---
-st.subheader("🎯 Objetivo")
-st.write("**Cientista de Dados | Inteligência Artificial | Visão Computacional**")
+# Navegação
+secao = st.radio(
+    "Navegue pelo portfólio",
+    [
+        "Apresentação",
+        "Competências",
+        "Experiência",
+        "Projetos",
+        "Formação",
+        "Contato"
+    ],
+    horizontal=True
+)
 
-# --- RESUMO PROFISSIONAL ---
-st.subheader("👤 Resumo Profissional")
-st.write("""
-Profissional com sólida experiência em tecnologia e implantação de sistemas, especializado em Ciência de Dados, 
-Inteligência Artificial e **Visão Computacional**. Certificado em IA Generativa (Google Gemini AI), **Modelos de 
-Detecção de Objetos (YOLO)** e Cloud Computing. **Desenvolvedor de 04 projetos práticos em Visão Computacional** 
-envolvendo processamento de imagens com OpenCV e Deep Learning (CNNs). Participante do programa Oracle Next Education 
-com formação em Ciência de Dados e participação em Hackathon oficial. Combina visão de negócio com capacidade técnica 
-aplicada a dados, IA profunda e arquiteturas de nuvem.
-""")
+st.divider()
 
-# --- COMPETÊNCIAS TÉCNICAS ---
-st.subheader("🛠️ Competências Técnicas")
-st.write("""
-- **Linguagens:** Python, SQL, MySQL.
-- **Visão Computacional & IA:** OpenCV, Algoritmos YOLO, Redes Neurais Convencionais (CNNs), Machine Learning, Deep Learning.
-- **Dados & BI:** Modelagem, Tratamento e Visualização de Dados, Power BI.
-- **Tecnologias:** Cloud Computing (OCI), Linux, Processamento e Filtragem de Imagens.
-""")
+# APRESENTAÇÃO
+if secao == "Apresentação":
 
-# --- EXPERIÊNCIA PROFISSIONAL ---
-st.subheader("💼 Experiência Profissional")
+    st.header("Perfil profissional")
 
-# --- PUC-Rio ---
-st.markdown("### **Instituto ECOA – PUC-Rio**")
-st.caption("Técnico Residente em Análise de Dados | 08/2025 a 11/2025")
-st.write("""
-- Tratamento e análise de dados para geração de insights operacionais e estratégicos.
-- Desenvolvimento de dashboards, pipelines de dados e visualizações dinâmicas.
-- Aplicação de técnicas analíticas e algoritmos de IA para solução de problemas complexos.
-""")
+    st.write("""
+    Profissional de tecnologia com experiência em suporte técnico,
+    implantação de sistemas, análise de dados e desenvolvimento de soluções.
 
-# --- SIMUS TECNOLOGIA ---
-st.markdown("### **Simus Tecnologia Ltda**")
-st.caption("Analista Fiscal SR | Janeiro de 2021 a Maio de 2023")
-st.write("""
-- Suporte especializado ao cliente em software fiscal (Windows/Visual Basic).
-- Responsável pela instalação, configuração e parametrização do sistema.
-- Condução de treinamentos técnicos das funcionalidades do software para clientes finais.
-""")
+    Atualmente direciono minha carreira para Engenharia de Inteligência
+    Artificial, com foco no desenvolvimento de aplicações inteligentes,
+    agentes autônomos e soluções baseadas em modelos de linguagem.
 
-# --- SOCIN ---
-st.markdown("### **SOCIN – Soluções Comerciais Integradas**")
-st.caption("Analista de Service Desk")
-st.write("""
-- Suporte técnico em ambiente Linux e Java.
-- Implantação e parametrização de sistemas.
-- Participação estratégica na migração fiscal nacional (ECF → NFC-e).
-""")
+    Minha trajetória combina experiência em ambientes corporativos,
+    visão de negócio e conhecimentos técnicos em Python, análise de dados,
+    IA generativa, frameworks de agentes e visão computacional.
 
-# --- FORMAÇÃO ACADÊMICA ---
-st.subheader("🎓 Formação Acadêmica")
-st.write("- **MBA Data Science & Analytics** – USP/ESALQ (em andamento)")
-st.write("- **MBA Big Data e Inteligência Competitiva** – Concluído")
-st.write("- **Pós-graduação em Análise de Dados** – Concluído")
-st.write("- **Graduação em Administração** – Concluído")
+    Busco transformar problemas reais em soluções tecnológicas,
+    integrando dados, automação e inteligência artificial.
+    """)
 
-# --- CERTIFICAÇÕES E CURSOS ---
-st.subheader("📜 Certificações e Cursos Extensão")
-st.write("""
-- **Formação em Visão Computacional (60h)** – NextVisual
-- **TIC em Trilhas: Visão Computacional com YOLO (24h)** – MCTI
-- Oracle Cloud Infrastructure Foundations Associate
-- Google Education – Gemini AI for Students (válido até 2029)
-- Artificial Intelligence Fundamentals – IBM
-- Cloud Aplicada – Venturus
-- Residência em Análise de Dados – PUC-Rio
-- Oracle Next Education (ONE) – Ciência de Dados (em andamento)
-""")
+    st.subheader("Áreas de atuação")
+
+    c1, c2, c3 = st.columns(3)
+
+    with c1:
+        st.metric("Foco principal", "Engenharia de IA")
+
+    with c2:
+        st.metric("Experiência profissional", "Tecnologia")
+
+    with c3:
+        st.metric("Formação complementar recente", "420 horas")
+
+# COMPETÊNCIAS
+elif secao == "Competências":
+
+    st.header("Competências técnicas")
+
+    c1, c2 = st.columns(2)
+
+    with c1:
+        st.subheader("Inteligência Artificial")
+        st.markdown("""
+        - IA Generativa e Engenharia de Prompts
+        - Agentes inteligentes e multiagentes
+        - LangChain
+        - LangGraph
+        - LangSmith
+        - Machine Learning
+        - Deep Learning
+        - Visão Computacional
+        - OpenCV e YOLO
+        """)
+
+        st.subheader("Programação")
+        st.markdown("""
+        - Python
+        - Java
+        - C++
+        - SQL
+        - APIs REST
+        """)
+
+    with c2:
+        st.subheader("Dados e Analytics")
+        st.markdown("""
+        - Pandas e NumPy
+        - BigQuery
+        - MySQL
+        - PostgreSQL
+        - SQLite
+        - Power BI
+        - Streamlit
+        - Visualização e tratamento de dados
+        """)
+
+        st.subheader("Infraestrutura e ferramentas")
+        st.markdown("""
+        - Linux / Debian
+        - Docker
+        - Git e GitHub
+        - Oracle Cloud Infrastructure
+        - Spring Boot
+        - Maven
+        """)
+
+# EXPERIÊNCIA
+elif secao == "Experiência":
+
+    st.header("Experiência profissional")
+
+    st.subheader("Instituto ECOA – PUC-Rio")
+    st.markdown("**Técnico Residente em Análise de Dados | Agosto a Novembro de 2025**")
+    st.markdown("""
+    - Participação em residência tecnológica voltada à análise de dados.
+    - Desenvolvimento de três projetos com Looker Studio.
+    - Utilização de Python, Pandas, NumPy, SQL e BigQuery.
+    - Tratamento, análise e visualização de dados para geração de insights.
+    """)
+
+    st.divider()
+
+    st.subheader("Simus Tecnologia")
+    st.markdown("**Analista de Suporte Pleno | Janeiro de 2021 a Maio de 2023**")
+    st.markdown("""
+    - Suporte técnico a sistemas e aplicações corporativas.
+    - Instalação, configuração e parametrização de sistemas.
+    - Atendimento e resolução de demandas técnicas de clientes.
+    """)
+
+    st.divider()
+
+    st.subheader("SOCIN – Soluções Comerciais Integradas")
+    st.markdown("**Analista Service Desk Sênior | 2011 a 2020**")
+    st.markdown("""
+    - Suporte técnico em ambientes corporativos.
+    - Implantação e parametrização de sistemas.
+    - Atuação em atendimento, análise e resolução de incidentes.
+    """)
+
+# PROJETOS
+elif secao == "Projetos":
+
+    st.header("Projetos e aplicações")
+
+    st.write("""
+    Projetos desenvolvidos durante minha trajetória de formação e
+    desenvolvimento profissional, envolvendo inteligência artificial,
+    dados, visão computacional e desenvolvimento de software.
+    """)
+
+    projetos = [
+        (
+            "Caso ENEM",
+            "Análise de dados educacionais, indicadores de vulnerabilidade "
+            "e utilização de agente de IA."
+        ),
+        (
+            "Desafio AI Engineer – Artefact",
+            "Desenvolvimento de solução com agente de IA, consultas "
+            "estruturadas, regras e validações."
+        ),
+        (
+            "TelecomX – Churn",
+            "Análise de dados e investigação de fatores associados "
+            "ao cancelamento de clientes."
+        ),
+        (
+            "Detecção de fraudes em cartões",
+            "Aplicação de técnicas de Machine Learning para identificação "
+            "de transações potencialmente fraudulentas."
+        ),
+        (
+            "Desafios de Visão Computacional",
+            "Experimentos com processamento de imagens, OpenCV e "
+            "modelos de detecção de objetos."
+        ),
+        (
+            "Modelos Multimodais",
+            "Estudos e aplicações envolvendo modelos de inteligência "
+            "artificial multimodais."
+        ),
+        (
+            "DeliveryTech",
+            "Projeto de desenvolvimento de aplicação com Java, "
+            "Spring Boot e práticas de engenharia de software."
+        ),
+        (
+            "Agentes de IA",
+            "Estudos e aplicações envolvendo frameworks e arquiteturas "
+            "de agentes inteligentes."
+        )
+    ]
+
+    for nome, descricao in projetos:
+        with st.expander(nome):
+            st.write(descricao)
+
+    st.markdown(
+        "**Explore os códigos e demais projetos:** "
+        "[GitHub – Rogersamacedo](https://github.com/Rogersamacedo)"
+    )
+
+# FORMAÇÃO
+elif secao == "Formação":
+
+    st.header("Formação acadêmica")
+
+    st.markdown("""
+    - **MBA em Data Science & Analytics** – USP/ESALQ (em andamento)
+    - **Pós-graduação em Análise de Dados, Big Data e Inteligência Competitiva**
+      – Descomplica (2021)
+    - **Pós-graduação em Controladoria e Finanças** – Estácio (2016)
+    - **Graduação em Administração** – Estácio (2014)
+    """)
+
+    st.divider()
+
+    st.header("Formação complementar")
+
+    cursos = [
+        ("Fundação FAT", "Bootcamp Arquitetura de Sistemas",
+         "120 horas | Concluído e aprovado | Certificado emitido"),
+        ("CECIERJ", "Ciência de Dados",
+         "180 horas | Concluído e aprovado | Certificado pendente"),
+        ("White Cube", "AI Talent Academy",
+         "80 horas | Certificado emitido"),
+        ("Matera", "DevOps",
+         "20 horas | Certificado emitido"),
+        ("Agência Espacial Brasileira", "Linguagem C++",
+         "20 horas | Certificado emitido")
+    ]
+
+    for instituicao, curso, situacao in cursos:
+        st.markdown(f"**{curso} – {instituicao}**")
+        st.caption(situacao)
+
+    st.divider()
+
+    st.subheader("Outras formações e certificações")
+
+    st.markdown("""
+    - Oracle Cloud Infrastructure Foundations Associate
+    - Google Education – Gemini AI for Students
+    - Artificial Intelligence Fundamentals – IBM
+    - Cloud Aplicada – Venturus
+    - Oracle Next Education – Ciência de Dados
+    """)
+
+# CONTATO
+elif secao == "Contato":
+
+    st.header("Vamos conversar?")
+
+    st.write("""
+    Tenho interesse em oportunidades na área de Engenharia de IA,
+    desenvolvimento de agentes inteligentes e soluções baseadas em dados.
+    """)
+
+    st.markdown("""
+    📍 Ribeirão Preto – SP
+
+    📧 [rogersamacedo@hotmail.com](mailto:rogersamacedo@hotmail.com)
+
+    🔗 [LinkedIn](https://www.linkedin.com/in/rogerio-macedo-11201229/)
+
+    💻 [GitHub](https://github.com/Rogersamacedo)
+    """)
+
+    st.link_button(
+        "Visitar meu LinkedIn",
+        "https://www.linkedin.com/in/rogerio-macedo-11201229/"
+    )
+
+    st.link_button(
+        "Visitar meu GitHub",
+        "https://github.com/Rogersamacedo"
+    )
+
+st.divider()
+
+st.caption(
+    "Portfólio profissional | Rogério Sá de Macedo | "
+    "Engenharia de Inteligência Artificial"
+)
